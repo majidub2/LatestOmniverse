@@ -1,0 +1,117 @@
+.new-arrivals-analytics {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  padding: 2rem;
+}
+
+.analytics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.analytics-header h1 {
+  font-size: 2rem;
+  color: hsl(var(--primary));
+  margin: 0 0 0.5rem 0;
+}
+
+.management-notes {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.management-notes h2 {
+  font-size: 1.5rem;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+}
+
+.note-card {
+  background: hsla(var(--primary), 0.05);
+  border-left: 4px solid hsl(var(--primary));
+  padding: 1.5rem;
+  border-radius: 4px;
+}
+
+.note-card p {
+  margin: 0.75rem 0;
+  line-height: 1.6;
+  color: hsl(var(--foreground));
+}
+
+.stock-section {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.stock-section h2 {
+  font-size: 1.5rem;
+  color: hsl(var(--foreground));
+  margin-bottom: 1.5rem;
+}
+
+.products-table {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.products-table h2 {
+  font-size: 1.5rem;
+  color: hsl(var(--foreground));
+  margin-bottom: 1.5rem;
+}
+
+.products-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.products-table th,
+.products-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.products-table th {
+  background: hsl(var(--muted));
+  font-weight: 700;
+  color: hsl(var(--foreground));
+}
+
+.status-new {
+  color: hsl(var(--primary));
+  font-weight: 700;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .analytics-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+}

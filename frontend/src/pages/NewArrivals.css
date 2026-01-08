@@ -1,0 +1,78 @@
+.new-arrivals-page {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  padding: 2rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.new-arrivals-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  color: hsl(var(--primary));
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: hsl(var(--muted-foreground));
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.arrivals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.arrival-card {
+  background: hsl(var(--card));
+  border: 2px solid hsl(var(--border));
+  border-radius: var(--radius);
+  padding: 3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.arrival-card:hover {
+  border-color: hsl(var(--primary));
+  box-shadow: 0 8px 24px hsla(var(--primary), 0.2);
+  transform: translateY(-4px);
+}
+
+.arrival-card h2 {
+  font-size: 1.8rem;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+}
+
+.arrival-card p {
+  font-size: 1rem;
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+}
+
+.back-section {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .arrivals-grid {
+    grid-template-columns: 1fr;
+  }
+}
